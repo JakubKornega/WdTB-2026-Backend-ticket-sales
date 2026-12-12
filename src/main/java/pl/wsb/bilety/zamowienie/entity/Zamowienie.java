@@ -41,4 +41,6 @@ public class Zamowienie {
     public LocalDateTime getDataZamowienia() { return dataZamowienia; }
     public String getStatus() { return status; }
     public BigDecimal getLacznaKwota() { return lacznaKwota; }
+
+    public void setStatus(String status) { this.status = status; }
 }
