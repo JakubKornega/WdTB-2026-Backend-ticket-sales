@@ -27,7 +27,7 @@
             Lokalnie podnosisz go sam na początku każdego laboratorium.
             W GitHub Actions tag lab-N uruchamia reguły laboratorium N.
         -->
-        <lab>4</lab>
+        <lab>5</lab>
     </properties>
 
     <dependencies>
@@ -99,7 +99,7 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <configuration>
                     <systemPropertyVariables>
-                        <lab>5</lab>
+                        <lab>${lab}</lab>
                         <project.dir>${project.basedir}</project.dir>
                     </systemPropertyVariables>
                     <trimStackTrace>true</trimStackTrace>
